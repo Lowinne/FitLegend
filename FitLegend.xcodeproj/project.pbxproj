@@ -34,6 +34,11 @@
 			path = Models;
 			sourceTree = "<group>";
 		};
+		E6D6B8312EFD6C2C00D6CC63 /* Manager */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Manager;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -53,6 +58,7 @@
 		E6D6B7D52EFC773F00D6CC63 = {
 			isa = PBXGroup;
 			children = (
+				E6D6B8312EFD6C2C00D6CC63 /* Manager */,
 				E6D6B8092EFC889000D6CC63 /* GoogleService-Info.plist */,
 				E6D6B7F92EFC803400D6CC63 /* Models */,
 				E6D6B7F82EFC802500D6CC63 /* View */,
@@ -88,6 +94,7 @@
 				E6D6B7E02EFC773F00D6CC63 /* FitLegend */,
 				E6D6B7F82EFC802500D6CC63 /* View */,
 				E6D6B7F92EFC803400D6CC63 /* Models */,
+				E6D6B8312EFD6C2C00D6CC63 /* Manager */,
 			);
 			name = FitLegend;
 			packageProductDependencies = (
@@ -285,6 +292,7 @@
 				CODE_SIGN_ENTITLEMENTS = FitLegend/FitLegend.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4P253F9SC7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
@@ -294,12 +302,13 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.bxsoftware.FitLegend;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bxsoftware.fitlegendVV12;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -319,6 +328,7 @@
 				CODE_SIGN_ENTITLEMENTS = FitLegend/FitLegend.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4P253F9SC7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
@@ -328,12 +338,13 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.bxsoftware.FitLegend;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bxsoftware.fitlegendVV12;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;

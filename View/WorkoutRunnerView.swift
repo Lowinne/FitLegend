@@ -122,21 +122,28 @@ struct WorkoutRunnerView: View {
     func finishWorkout() {
         guard let currentUser = users.first else { return }
         
-        // Calcul de l'XP : ex 100 XP par exercice terminé + bonus de temps
-        let xpGained = (workout.exercises.count * 100) + (timeElapsed / 60 * 10)
+        // 1. Calculs des données
+        // Estimation simple : 6 calories par minute pour de la muscu (moyenne standard)
+        let durationInMinutes = Double(timeElapsed) / 60.0
+        let caloriesBurned = durationInMinutes * 6.0
         
-        // Mise à jour de l'utilisateur
+        let startDate = Date().addingTimeInterval(-Double(timeElapsed)) // Il y a X minutes
+        let endDate = Date()
+        
+        // 2. Sauvegarde dans Apple Santé
+        HealthManager.shared.saveWorkout(startTime: startDate, endTime: endDate, calories: caloriesBurned)
+        
+        // 3. Logique de jeu (XP) - Ton code existant
+        let xpGained = (workout.exercises.count * 100) + (timeElapsed / 60 * 10)
         currentUser.currentXP += xpGained
         
-        // Logique de montée de niveau (Level Up)
         if currentUser.currentXP >= currentUser.xpToNextLevel {
             currentUser.level += 1
             currentUser.currentXP -= currentUser.xpToNextLevel
-            // On augmente la difficulté pour le prochain niveau
             currentUser.xpToNextLevel = Int(Double(currentUser.xpToNextLevel) * 1.2)
         }
         
-        // Sauvegarde et fermeture
+        // 4. Sauvegarde locale et fermeture
         try? modelContext.save()
         dismiss()
     }

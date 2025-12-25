@@ -12,6 +12,7 @@ import FirebaseCore
 @main
 struct FitLegendApp: App {
     
+    @StateObject var authManager = AuthManager()
     @UIApplicationDelegateAdaptor(AppDelegate.self) var delegate
     // C'est ici qu'on initialise la base de données pour nos 3 modèles
     var sharedModelContainer: ModelContainer = {
@@ -30,12 +31,17 @@ struct FitLegendApp: App {
     }()
 
     var body: some Scene {
-        WindowGroup {
-            ContentView()
+            WindowGroup {
+                Group {
+                    if authManager.userSession != nil {
+                        ContentView() // L'app normale
+                    } else {
+                        LoginView() // L'écran de connexion
+                    }
+                }
+                .modelContainer(sharedModelContainer)
+            }
         }
-        // On injecte la base de données dans toute l'application
-        .modelContainer(sharedModelContainer)
-    }
 }
 
 class AppDelegate: NSObject, UIApplicationDelegate {

@@ -61,6 +61,10 @@ struct ContentView: View {
                 .sheet(isPresented: $showAddExercise) {
                     AddExerciseView()
                 }
+                .onAppear {
+                    // Demande l'accès à Santé dès que l'utilisateur arrive sur l'accueil
+                    HealthManager.shared.requestAuthorization()
+                }
             }.tabItem {
                 Label("Exercices", systemImage: "dumbbell")
             }
